@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Last Look, the last look before the money leaves</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div id="sr-status" aria-live="polite" class="sr-only"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none">
+        <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/>
+        <path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M8.4 11h5.2M11 8.4v5.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <div class="brand-text">
+      <div class="brand-name">Last Look</div>
+      <div class="brand-tag">the last look before the money leaves</div>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <button class="btn-ghost" id="replay-btn" hidden>↻ Replay</button>
+  <div class="source-line" id="source-line"></div>
+  <button class="btn-rerun" id="rerun-btn" hidden>Re-run live</button>
+  <div class="egress" title="Last Look runs in-perimeter on the fund's own infrastructure, on Mistral's open weights. The counterparty data never leaves the building.">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M9.5 9.5 7 12a3.5 3.5 0 0 0 5 5l1-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M14.5 14.5 17 12a3.5 3.5 0 0 0-5-5l-1 1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="m4 4 16 16" stroke="var(--watch)" stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
+    <span><b>on-prem</b><i id="egress-sub">no egress</i></span>
+  </div>
+</header>
+
+<!-- ===================== ACT 1, the stepped deck ===================== -->
+<div id="show">
+
+  <section class="scene s-title" data-scene>
+    <div class="scene-in">
+      <div class="kicker">A Mistral Document AI demo</div>
+      <h1 class="title-xl">Last Look</h1>
+      <p class="title-tag">the last look before the money leaves</p>
+      <p class="lede">Every tool that guards a payment hunts for something new: a new payee, a new
+        account, a number it has never seen. The payment that takes you down is the opposite of new. It
+        goes to an account you have paid a hundred times, on a day nobody looks twice.</p>
+      <p class="byline">Document AI that does not just read a document, it acts on one. Built by
+        Ihor Hulida.</p>
+    </div>
+  </section>
+
+  <section class="scene s-ask" data-scene>
+    <div class="scene-in">
+      <div class="kicker">11am · at three the run goes to the bank to pay</div>
+      <div class="mini-paper">
+        <div class="mini-kind">Payment instruction · PAY-2026-0190</div>
+        <p>Pay <span class="mono">EUR 2,400,000</span> to Meridian for the bunkers. The vessel loads at
+          Rotterdam in three days; the terminal holds the cargo until the money clears.</p>
+        <div class="mini-foot">to <span class="mono">NL18 RABO 0123 4567 89</span> · an account you have paid before</div>
+      </div>
+      <h2 class="ask">Would you send it?</h2>
+    </div>
+  </section>
+
+  <section class="scene s-safe" data-scene>
+    <div class="scene-in">
+      <p class="big">So you send it. Every safeguard you run would agree.</p>
+      <ul class="checks">
+        <li><span class="ok">✓</span> Fraud screen <i>account is not new, paid out a dozen times</i></li>
+        <li><span class="ok">✓</span> Approvers <i>the instruction is authorized</i></li>
+        <li><span class="ok">✓</span> Amount <i>in line with the last invoices</i></li>
+      </ul>
+      <p class="big-sub">Nothing flags, because nothing here is unusual.</p>
+    </div>
+  </section>
+
+  <section class="scene s-reveal" data-scene>
+    <div class="scene-in">
+      <p class="reveal-lead">The account is not unusual. It is just <span class="bad">wrong</span>.</p>
+      <div class="vs">
+        <div class="vs-side"><span class="vs-k">Today's instruction</span><span class="vs-v mono bad">NL18 RABO …89</span><span class="vs-note">the account it points at</span></div>
+        <div class="vs-side"><span class="vs-k">Your March letter, on file</span><span class="vs-v mono ok">NL42 INGB …21</span><span class="vs-note">signed by the supplier, the old account retired</span></div>
+      </div>
+      <p class="big-sub">Meridian moved banks in March, in writing. Today's payment points at the account that letter told you to stop using.</p>
+    </div>
+  </section>
+
+  <section class="scene s-meet" data-scene>
+    <div class="scene-in">
+      <h2 class="big">Last Look reads it the way you would, with time to spare.</h2>
+      <div class="doc-chips">
+        <span class="chip">Contract</span><span class="chip">4 recent invoices</span><span class="chip">Bank-change letter</span><span class="chip">Vendor master</span>
+      </div>
+      <p class="big-sub">The model reads the documents that authorise an account, a signed change addendum or an onboarding verification, and keeps the vendor master current; plain code then checks the payment's account against that controlled list. Today, on Meridian, the account is one a signed letter retired, so it holds.</p>
+    </div>
+  </section>
+
+  <section class="scene s-when" data-scene>
+    <div class="scene-in">
+      <h2 class="big">Holding the wrong payment is half the job.</h2>
+      <p class="big-sub">For the ones that are fine, the same read answers a different question. Not whether to pay, but when. It reads the terms and sets the last safe day:</p>
+      <div class="when-line">
+        <span class="when-pill">hold the cash to the net-30 due date</span>
+        <span class="when-pill">earning right up to the last safe day</span>
+        <span class="when-pill watch">never trip the late penalty or strand a critical supplier</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s-forecast" data-scene>
+    <div class="scene-in">
+      <h2 class="big">Once every payment has a date, the run is a forecast.</h2>
+      <div class="book-mini">
+        <div><span class="bm-k">Leaving, dated</span><span class="bm-v ok mono">1,840,000</span></div>
+        <div><span class="bm-k">Held, set aside</span><span class="bm-v watch mono">2,400,000</span></div>
+      </div>
+      <p class="big-sub">The same read that stops a wrong payment tells you, days ahead, when you will need the cash. Nobody is surprised by a number when the run goes out.</p>
+    </div>
+  </section>
+
+  <section class="scene s-door" data-scene>
+    <div class="scene-in">
+      <h2 class="headline">One read: whether the money leaves, when, and what it means for tomorrow.</h2>
+      <p class="title-tag">Work today's run yourself.</p>
+      <button class="cta" id="enter-tool">Open the desk ↓</button>
+    </div>
+  </section>
+
+  <nav id="deck-nav" aria-label="Steps">
+    <button id="deck-prev" class="deck-arrow" aria-label="Previous">‹ Back</button>
+    <div class="deck-dots" id="deck-dots"></div>
+    <span class="deck-count" id="deck-count"></span>
+    <button id="deck-next" class="deck-arrow deck-next">Next ›</button>
+  </nav>
+  <button id="deck-skip" class="deck-skip">Skip to the desk ↓</button>
+
+</div>
+
+<!-- ===================== ACT 2, the workbench ===================== -->
+<main id="app">
+
+  <section class="situation">
+    <span class="who">Avery N., Payments Controller</span>
+    <span class="dot" aria-hidden="true"></span>
+    <span class="ctx">Today's outbound run, a mid-market fund. Two payments to two counterparties. At 3pm it goes to the bank to pay.</span>
+    <span class="banner" id="banner"></span>
+  </section>
+
+  <section class="run">
+    <!-- today's queue: run each payment and watch it work -->
+    <div class="queue" id="queue" role="list"></div>
+
+    <!-- the theater: one run unfolds here, stage by stage -->
+    <div class="theater" id="theater">
+      <div class="rail" id="rail" aria-label="Stages"></div>
+      <div class="stage" id="stage"></div>
+      <div class="run-controls" id="run-controls"></div>
+    </div>
+  </section>
+
+  <section class="proof" id="proof" aria-labelledby="proof-title" hidden>
+    <div class="proof-head">
+      <h2 id="proof-title">Why Avery can sign the run</h2>
+      <span class="proof-note" id="proof-note"></span>
+    </div>
+    <div class="proof-grid">
+      <div class="governance" id="governance"></div>
+      <div class="book" id="book"></div>
+    </div>
+    <div class="proof-foot">
+      <button class="cta" id="to-closing">What is under it all ↓</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== ACT 3, the closing act ===================== -->
+<div id="close">
+  <button id="close-back" class="btn-ghost close-back">‹ Back to the desk</button>
+
+  <section class="scene" data-cscene>
+    <div class="scene-in">
+      <div class="kicker">After the run</div>
+      <h2 class="big">Two payments. One read each.</h2>
+      <div class="close-jobs">
+        <div class="cj"><span class="cj-k">Defended</span><span class="cj-v">held the retired account, released the clean one</span></div>
+        <div class="cj"><span class="cj-k">Timed</span><span class="cj-v">set each release to the last safe day</span></div>
+        <div class="cj"><span class="cj-k">Forecast</span><span class="cj-v">the run became tomorrow's cash plan</span></div>
+      </div>
+      <p class="close-note">All in the building, on Mistral's open weights. Nothing leaves, and no money moves by itself.</p>
+    </div>
+  </section>
+
+  <section class="scene" data-cscene>
+    <div class="scene-in truth-in">
+      <div class="kicker">The truth. We trust only the code for this.</div>
+      <h2 class="big">What is real, and what is staged.</h2>
+      <div class="truth-grid">
+        <div class="truth-col">
+          <div class="truth-h live">Live, on the Mistral API</div>
+          <ul>
+            <li>Read the document: OCR reads the payment instruction off its image (<span class="mono">mistral-ocr-latest</span>), then an extraction call pulls its data model, the counterparty, amount, and account (<span class="mono">mistral-medium-latest</span>).</li>
+            <li>Build the approved list: OCR reads the authoritative account document, the signed bank-change addendum or the onboarding bank-account verification, and an extraction call pulls the account facts that update the vendor master.</li>
+            <li>On a release, OCR plus an extraction call also read the contract into the timing rules (cached after the first time).</li>
+          </ul>
+        </div>
+        <div class="truth-col">
+          <div class="truth-h cached">Derived, then cached</div>
+          <ul>
+            <li>The timing rules: extracted once from the contract (OCR plus extraction), cached on disk by a content hash, reused on every later release until the contract changes.</li>
+            <li>The first release that needs it pays the parse, about four seconds; the rest are instant.</li>
+          </ul>
+        </div>
+        <div class="truth-col">
+          <div class="truth-h det">Deterministic code, no model</div>
+          <ul>
+            <li>The account check: is the instruction's account on the approved list the model built? The model never makes the call.</li>
+            <li>The release, hold, and callback decision.</li>
+            <li>The last-safe-day math: hold the cash to the net-term due date.</li>
+            <li>The forward-book sums.</li>
+            <li>The governance rates: catch, cry-wolf, abstain, the cardinal-sin rate (a real breach released, held at zero), and accuracy.</li>
+          </ul>
+        </div>
+        <div class="truth-col">
+          <div class="truth-h synth">Synthetic, authored</div>
+          <ul>
+            <li>The documents: the vendor master, the contracts, the invoices, the letters. Disclosed-synthetic. The vendor master and the invoices are held as structured records (an invoice is never an account authority); the instruction, the bank-change addendum, the onboarding verification, and the contract are read from their images by OCR.</li>
+            <li>The ground-truth labels the rates are scored against.</li>
+            <li>No payment rail and no bank are wired. The callback is a verdict, not an action. No money moves.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="big-sub small">The model extracts; the code decides. The read and approved-list steps are live Mistral calls made when you click them, never replayed. The timing rules are the one exception: extracted live the first time, then reused from the on-disk cache above. Built by Ihor Hulida.</p>
+    </div>
+  </section>
+
+  <nav id="close-nav" aria-label="Closing steps">
+    <button id="close-prev" class="deck-arrow">‹ Back</button>
+    <div class="deck-dots" id="close-dots"></div>
+    <span class="deck-count" id="close-count"></span>
+    <button id="close-next" class="deck-arrow deck-next">Next ›</button>
+  </nav>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

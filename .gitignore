@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+scenarios/*/cache/
+scenarios/*/cp/*/cache/
+web/cache/
+BUILD-PLAN.md
+DESIGN.md
+STORY.md
+scenarios/payment/README.md

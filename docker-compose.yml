@@ -1,0 +1,8 @@
+services:
+  last-look:
+    build: .
+    ports:
+      - "8200:8200"
+    # reads MISTRAL_API_KEY from a local .env file (copy .env.example to .env, add your key).
+    # The key stays on your machine; it is passed in at runtime, never built into the image.
+    env_file: .env

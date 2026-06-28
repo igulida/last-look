@@ -1,0 +1,18 @@
+{
+  "doc_id": "MSA-2025-0188",
+  "title": "Master Services Agreement — Inland Feeder & Port Handling",
+  "clauses": [
+    {
+      "clause_ref": "3.1",
+      "text": "Payment terms. Buyer shall pay each undisputed invoice in full within thirty (30) days of the invoice date (net 30), by electronic transfer to the Contractor account particulars set out in Schedule A."
+    },
+    {
+      "clause_ref": "3.4",
+      "text": "Late payment. Any undisputed amount unpaid by its net 30 due date shall accrue interest at one and one-half percent (1.5%) per month, or part of a month, from the due date until cleared funds are received."
+    },
+    {
+      "clause_ref": "8.2",
+      "text": "Change of account details. The Contractor account particulars may be changed only by a written addendum signed by an authorised signatory of each party; no redirection notified by email, by invoice annotation, or by letter alone is effective until such an addendum is executed."
+    }
+  ]
+}

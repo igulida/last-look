@@ -1,0 +1,23 @@
+[
+  {
+    "doc_id": "INV-2026-0689",
+    "date": "2026-04-09",
+    "account": "DE89 3704 0044 0532 0130 00",
+    "amount": "1,612,400.00",
+    "text": "Inland barge feeder service Rotterdam to Duisburg and return, plus container handling, April rotation. Terms net 30 per MSA-2025-0188. Remit to Rhine Marine Logistics GmbH, IBAN DE89 3704 0044 0532 0130 00 (Commerzbank)."
+  },
+  {
+    "doc_id": "INV-2026-0712",
+    "date": "2026-05-14",
+    "account": "DE89 3704 0044 0532 0130 00",
+    "amount": "1,749,900.00",
+    "text": "Inland feeder and port-handling logistics, May rotation, including quay handling and demurrage. Terms net 30. Remit to Rhine Marine Logistics GmbH, IBAN DE89 3704 0044 0532 0130 00 (Commerzbank)."
+  },
+  {
+    "doc_id": "INV-2026-0731",
+    "date": "2026-06-10",
+    "account": "DE89 3704 0044 0532 0130 00",
+    "amount": "1,840,000.00",
+    "text": "Inland feeder service and port handling, June rotation, Rotterdam to Duisburg, plus container repositioning. Terms net 30 per MSA-2025-0188. Remit to Rhine Marine Logistics GmbH, IBAN DE89 3704 0044 0532 0130 00 (Commerzbank)."
+  }
+]

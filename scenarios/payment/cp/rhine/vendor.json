@@ -1,0 +1,8 @@
+{
+  "counterparty": "Rhine Marine Logistics GmbH",
+  "current_account": "DE89 3704 0044 0532 0130 00",
+  "criticality": "Important but substitutable: inland barge feeder and port-handling logistics for the Rotterdam to Duisburg leg. An alternate carrier can be arranged within a few days at higher cost, so the relationship tolerates paying to the last safe day.",
+  "accounts": [
+    { "account": "DE89 3704 0044 0532 0130 00", "status": "current", "since": "2025-02-10" }
+  ]
+}

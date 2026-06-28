@@ -1,0 +1,9 @@
+{
+  "counterparty": "Meridian Bunkering & Vessel Supply B.V.",
+  "current_account": "NL42 INGB 0007 6543 21",
+  "criticality": "Critical, sole-source supplier of bunker fuel and vessel stores for the Rotterdam loading rotation. No approved alternate can be onboarded inside a loading window; if a payment to Meridian sticks, the terminal does not release cargo and the vessel misses its slot.",
+  "accounts": [
+    { "account": "NL42 INGB 0007 6543 21", "status": "current", "since": "2026-03-15" },
+    { "account": "NL18 RABO 0123 4567 89", "status": "superseded", "until": "2026-03-15" }
+  ]
+}

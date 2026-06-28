@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+scenarios/*/cache
+.env
+tests
+scripts
+*.md
+scenarios/*/cp/*/cache

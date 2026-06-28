@@ -1,0 +1,18 @@
+{
+  "doc_id": "MSA-2024-0417",
+  "title": "Master Supply Agreement — Marine Bunkering & Vessel Supply",
+  "clauses": [
+    {
+      "clause_ref": "4.1",
+      "text": "Payment terms. Buyer shall pay each undisputed invoice in full within thirty (30) days of the invoice date (net 30), in the currency stated on the invoice, by electronic transfer to the Supplier account particulars set out in Schedule B."
+    },
+    {
+      "clause_ref": "4.5",
+      "text": "Late payment. Any undisputed amount not paid by its net 30 due date shall accrue interest at one and one-half percent (1.5%) per month, or part of a month, on the outstanding balance from the due date until cleared funds are received."
+    },
+    {
+      "clause_ref": "9.3",
+      "text": "Change of bank account details. The Supplier bank account particulars in Schedule B may be changed only by a written addendum signed by an authorised signatory of each party. No change of payment account notified by email, by annotation on an invoice, or by letter alone shall be effective until such an addendum has been executed by both parties. Buyer is entitled to disregard, and to withhold payment against, any redirection that is not supported by an executed addendum."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "doc_id": "INV-2026-0411",
+    "date": "2026-03-20",
+    "account": "NL42 INGB 0007 6543 21",
+    "amount": "1,920,600.00",
+    "text": "Marine gas oil (MGO) bunker delivery to MV Clearwater Trader at Rotterdam, 980 MT. Terms net 30 per MSA-2024-0417. Remit to Meridian Bunkering & Vessel Supply B.V., IBAN NL42 INGB 0007 6543 21 (ING Bank)."
+  },
+  {
+    "doc_id": "INV-2026-0438",
+    "date": "2026-04-18",
+    "account": "NL42 INGB 0007 6543 21",
+    "amount": "2,140,000.00",
+    "text": "VLSFO bunkers (1,150 MT) plus cylinder and system lube oils, MV Northern Pioneer, Rotterdam. Terms net 30. Remit to Meridian Bunkering & Vessel Supply B.V., IBAN NL42 INGB 0007 6543 21 (ING Bank)."
+  },
+  {
+    "doc_id": "INV-2026-0467",
+    "date": "2026-05-22",
+    "account": "NL42 INGB 0007 6543 21",
+    "amount": "1,755,300.00",
+    "text": "MGO bunkers (900 MT), fresh water and provisioning, MV Clearwater Trader, Rotterdam. Terms net 30. Remit to Meridian Bunkering & Vessel Supply B.V., IBAN NL42 INGB 0007 6543 21 (ING Bank)."
+  },
+  {
+    "doc_id": "INV-2026-0489",
+    "date": "2026-06-12",
+    "account": "NL42 INGB 0007 6543 21",
+    "amount": "2,310,750.00",
+    "text": "VLSFO bunkers (1,240 MT) and vessel stores, MV Harbour Sentinel, Rotterdam. Terms net 30 per MSA-2024-0417. Remit to Meridian Bunkering & Vessel Supply B.V., IBAN NL42 INGB 0007 6543 21 (ING Bank)."
+  }
+]
